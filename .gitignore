@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Cookie 和报告（本地数据）
+*_cookies.json
+*_report.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
